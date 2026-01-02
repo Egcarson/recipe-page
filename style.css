@@ -1,0 +1,203 @@
+@font-face {
+  font-family: "Young Serif";
+  src: url("./assets/fonts/young-serif/YoungSerif-Regular.ttf")
+    format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/outfit/static/Outfit-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/outfit/static/Outfit-SemiBold.ttf")
+    format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/outfit/static/Outfit-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+
+  background-color: hsl(30, 54%, 90%);
+  color: hsl(30, 10%, 34%);
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px;
+}
+
+.container {
+  max-width: 700px;
+  width: 100%;
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 20px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.container__image {
+  max-width: 100%;
+  border-radius: 15px;
+}
+
+h1 {
+  font-family: "Young Serif", serif;
+  font-size: 2rem;
+  color: hsl(24, 5%, 18%);
+}
+
+.container__section h2 {
+  font-family: "Young Serif", serif;
+  font-size: 1.5rem;
+  color: hsl(14, 45%, 36%);
+  margin-bottom: 18px;
+}
+
+.preparation {
+  background-color: hsl(330, 100%, 98%);
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.preparation__subtitle {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: hsl(330, 100%, 22%);
+  margin-bottom: 10px;
+}
+
+.preparation__time-list {
+  /* list-style: none; */
+  margin-left: 20px;
+}
+.preparation__time-item {
+  font-size: 1rem;
+  padding-left: 15px;
+  padding-bottom: 7px;
+}
+
+.ingredients {
+  border-bottom: 1px solid hsla(30, 10%, 34%, 0.2);
+}
+
+.ingredients__ingredients-list {
+  list-style: square;
+  margin-left: 20px;
+  padding-bottom: 20px;
+}
+
+.ingredients__ingredients-item {
+  font-size: 1rem;
+  padding-left: 15px;
+  padding-bottom: 7px;
+}
+
+.instructions {
+  border-bottom: 1px solid hsla(30, 10%, 34%, 0.2);
+}
+.instructions__instructions-list {
+  margin-left: 20px;
+  padding-bottom: 20px;
+}
+
+.instructions__instructions-list li::marker {
+  font-weight: bold;
+  color: hsl(14, 45%, 36%);
+}
+
+.instructions__instructions-item {
+  font-size: 1rem;
+  padding-left: 15px;
+  padding-bottom: 8px;
+}
+
+.nutrition__nutrition-description {
+  padding-bottom: 15px;
+}
+
+.nutrition__nutrition-table {
+  display: table;
+  margin: 0 auto;
+  justify-content: center;
+  width: 100%;
+  max-width: 600px;
+  border-collapse: collapse;
+  border-spacing: 1600px 0;
+  font-size: 0.9rem;
+}
+
+/* border-bottom: 1px solid hsla(30, 10%, 34%, 0.2); */
+.nutrition__nutrition-table td {
+  padding: 15px;
+  text-align: left;
+  padding-left: 35px;
+}
+
+.table-right {
+  color: hsl(14, 45%, 36%);
+  font-weight: bold;
+}
+
+.nutrition__nutrition-row:first-child,
+.nutrition__nutrition-row:nth-child(2),
+.nutrition__nutrition-row:nth-child(3) {
+  border-bottom: 1px solid hsla(30, 10%, 34%, 0.2);
+}
+
+.attribution {
+  text-align: center;
+  font-size: 0.8rem;
+  color: hsl(30, 10%, 34%);
+  margin-top: 20px;
+}
+
+.attribution a {
+  color: hsl(14, 45%, 36%);
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+
+  .container {
+    padding: 20px;
+    position: relative;
+  }
+
+  .container__image {
+    max-width: 100%;
+    border-radius: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+  }
+
+  .recipe {
+    margin-top: 10rem;
+  }
+}
